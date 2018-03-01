@@ -1,4 +1,4 @@
-`<!DOCTYPE html>
+> `<!DOCTYPE html>
 <html>
 	<head>
 		<title> Login-Nico </title>
@@ -174,4 +174,4 @@
 // 3. prompt: Eingabe des Alters. Wenn Benutzer älter als 17 und jünger als 60, => "Du darfst Whisky kaufen" in Fettschrift.
 </script>
 </body>
-</html>`
+</html>`> 
